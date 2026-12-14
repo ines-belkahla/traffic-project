@@ -1,0 +1,10 @@
+vtest/
+__pycache__/
+.ipynb_checkpoints/
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoints/
+stream_in/
+stream_out/
+*.log
