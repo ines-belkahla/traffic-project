@@ -78,6 +78,7 @@ def main():
     preds[best].select("date_time", LABEL, F.round("prediction").alias("prediction")) \
         .orderBy("date_time").show(10)
 
+    input("\nSpark UI: http://localhost:4040  -> press Enter to stop Spark...")
     spark.stop()
 
 
