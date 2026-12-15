@@ -1,0 +1,4 @@
+model,rmse,mae,r2,train_time_s
+GBT,420.056,253.35,0.956,72.8
+RandomForest,561.113,392.612,0.921,31.1
+LinearRegression,1771.588,1554.352,0.209,22.8
