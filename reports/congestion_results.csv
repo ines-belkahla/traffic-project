@@ -1,0 +1,4 @@
+approach,model,accuracy,f1,weightedPrecision,weightedRecall,train_time_s
+B. regression + thresholds,GBT (step 3),0.908,0.908,0.909,0.908,
+A. classification,RandomForestClassifier,0.881,0.881,0.882,0.881,4.9
+A. classification,LogisticRegression,0.659,0.657,0.657,0.659,3.1
