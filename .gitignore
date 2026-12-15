@@ -8,3 +8,4 @@ checkpoints/
 stream_in/
 stream_out/
 *.logtmp_test/
+data/processed/
