@@ -4,26 +4,7 @@ A traffic analytics application built with **PySpark**, **Spark MLlib** and **Sp
 It predicts hourly traffic volume, classifies congestion levels, and processes a simulated real-time feed of new observations with monitoring.
 
 > Big Data project, academic year 2026–2027
-> Team: **A**, **B**, **C**, supervised by **T**
-
----
-
-## Table of contents
-
-1. [Quick start (first time)](#quick-start-first-time)
-2. [Project overview](#project-overview)
-3. [Dataset](#dataset)
-4. [Key results](#key-results)
-5. [Project structure](#project-structure)
-6. [Requirements](#requirements)
-7. [Installation](#installation)
-8. [How to run](#how-to-run)
-9. [Pipeline details](#pipeline-details)
-10. [Outputs](#outputs)
-11. [Monitoring](#monitoring)
-12. [Troubleshooting](#troubleshooting)
-13. [Limitations and future work](#limitations-and-future-work)
-14. [License and credits](#license-and-credits)
+> Team: **Sarra-dev**, **weslatiwissem** and **ines-belkahla**
 
 ---
 
