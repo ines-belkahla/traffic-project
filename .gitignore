@@ -7,6 +7,7 @@ derby.log
 checkpoints/
 stream_in/
 stream_out/
-*.logtmp_test/
+*.log
+tmp_test/
 data/processed/
 models/
